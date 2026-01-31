@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif; */
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(18, 7, 66);
+    padding: 0.5rem;
+    
+}
+.navmenu{
+    display: flex;
+    align-items: center;  
+    gap: 2rem;
+    color: white; 
+    padding: 1%;
+}
+.image img{
+    width: 7vh;
+    border: 1rem;
+    border-radius: 50%;
+    height: 6vh;
+}
+.navbutton{
+    height: 3vh;
+    border: 1rem;
+    border-radius: 5px;
+    background-color:#C0C0C0;
+}
+.search{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(53, 24, 117);
+}
+#search{
+    font-size: xxx-large;
+    padding: 1rem;
+}
+
+.form{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 2rem;
+    padding-bottom: 2%;
+}
+body{
+    background-color: rgb(207, 187, 187);
+}
+.projects  {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;   
+    gap: 15px;
+    
+}
+
+.frame {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 8px;
+    width: 25vw;
+    height: 50vh;
+    box-shadow: 
+        0 4px 6px rgba(0,0,0,0.25),
+        0 8px 20px rgba(0,0,0,0.15);
+    
+    
+}
+.tiac{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+#img{
+    /* background-color: tan; */
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    width: 100%;
+}
+#body{
+    /* display: flex;
+    flex-direction: column;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 2rem;
+    padding: 2rem;
+    background-color: silver; */
+     display: flex;
+     align-items: center;
+    justify-content: space-evenly;
+    flex-direction: row;   
+    padding-top: 10%;
+    gap: 15px;
+    
+}
+
+/* ONE user */
+.user-card{
+    /* display: flex;
+    gap: 2rem;
+    background-color: red;
+    padding: 1.5rem;
+    border-radius: 10px; */
+      display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 8px;
+    width: 25vw;
+    height: 50vh;
+    box-shadow: 
+        0 4px 6px rgba(0,0,0,0.25),
+        0 8px 20px rgba(0,0,0,0.15);
+    
+}
+.hometop{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1%;
+}
+#hometop{
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+.homesecond {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* flex-direction: column; */
+    gap: 1rem;
+   
+}
+.onetwo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;   
+    gap: 1rem;
+}
+
+body{
+    background-color: #3a8f83;
+    color: white;
+}
+
+
+.homenavbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.homelogo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-box{
+    background-color: orange;
+    color: white;
+    width: 55px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+}
+
+.signin{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero{
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1{
+    font-size: 48px;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+.hero p{
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.cta {
+    background-color: #ff8000;
+    border: none;
+    padding: 14px 30px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    
+}
+.pro ,.use{
+    background-color: #ff8000;
+    border: none;
+    padding: 10px 25px;
+    font-size: 8px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    /* cursor: pointer; */
+    color: white;
+
+}

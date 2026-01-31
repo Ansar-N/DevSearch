@@ -1,0 +1,63 @@
+{% extends 'main.html' %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    {% block content %}
+    <div class="search">
+        <div id="search">Search For <bold>Projects</bold>
+        </div>
+        <div class="form">
+
+            <div><input
+                    style="width: 20rem; height: 2rem; border-radius: 7px; text-indent: 0.5rem; border:1px solid black"
+                    type="text" placeholder="Search Projects">
+            </div>
+            <div><button style="width: 5rem; height: 2.3rem; border-radius: 7px; border:1px solid black">Search</button>
+            </div>
+
+        </div>
+    </div>
+
+    <p><a href="{% url 'createproject' %}">Create Project</a></p>
+
+    <div class="projects">
+        {% for i in projects %}
+        <div class="frame">
+            <div id="img">
+                {% if i.img %}
+                <a href="{% url 'singleproject' i.id %}"><img src="{{ i.img.url }}" width="200" style="background-color: yellow;"></a>
+                {% endif %}
+                <p>{{i.title}}</p>
+            </div>
+
+            <div class="tiac">
+                <div class="title">
+                    <p>{{ i.description}}
+                    </p>
+                    </a>
+                </div>
+
+                <!-- <div class="actions">
+                    <button> <a href="{% url 'update' i.id %}" style="text-decoration: none;">Edit</a>
+                    </button>
+                    <button><a href="{% url 'delete' i.id %}" style="text-decoration: none;">Delete</a></button>
+                </div> -->
+            </div>
+
+        </div>
+        {% endfor %}
+    </div>
+
+
+    {% endblock %}
+</body>
+
+</html>

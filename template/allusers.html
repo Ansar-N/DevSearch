@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USERS</title>
+    <link rel="stylesheet" href="{% static 'style/main.css'  %}">
+</head>
+
+<body>
+    <div id="body">
+        {% for i in allusers %}
+        <div class="user-card">
+
+            <div class="imna">
+                {% if i.profileimg %}
+                <img src="{{ i.profileimg.url }}" width="60">
+                {% endif %}
+                <p>{{ i.name }}</p>
+            </div>
+
+            <div class="bio">
+                <p>{{ i.email }}</p>
+                <p>{{ i.about }}</p>
+                <p>{{ i.bio }}</p>
+                <p>{{ i.github }}</p>
+                <p>{{ i.linkedin }}</p>
+            </div>
+
+        </div>
+        {% endfor %}
+    </div>
+
+</body>
+
+</html>

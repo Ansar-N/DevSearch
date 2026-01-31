@@ -1,0 +1,13 @@
+<form method="POST" action="login">
+    <input type="email" placeholder="Enter Email ID">
+    <input type="password" placeholder="Password">
+    <button>Create </button>
+    <a href="{% url 'home' %}"><button>Back</button></a>
+
+</form>
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Submit</button>
+    
+</form>

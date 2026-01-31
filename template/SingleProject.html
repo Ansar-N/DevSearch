@@ -1,0 +1,28 @@
+{% extends 'main.html' %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    {% block content %}
+    <p>
+    </p>
+    <img src="{{ singleproject.img.url }}" alt="nothing" width="80+">
+    <a target="_blank" href="{{ singleproject.source_link}}">{{ singleproject.title }}</a>--
+    {{ singleproject.description }}
+    </p>
+    <div class="actions">
+        <button> <a href="{% url 'update' singleproject.id %}" style="text-decoration: none;">Edit</a>
+        </button>
+        <button><a href="{% url 'delete' singleproject.id %}" style="text-decoration: none;">Delete</a></button>
+    </div>
+    {% endblock %}
+
+</body>
+
+</html>

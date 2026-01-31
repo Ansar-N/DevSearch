@@ -1,0 +1,10 @@
+{% extends 'main.html' %}
+
+{% block content %}
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        <p>Are you sure, Do you want Delete </p>
+        <button name="action"  value="Delete" >Delete</button>
+        <button name="action"  value="Go Back">Go Back</button>
+    </form>
+{% endblock content %}

@@ -1,0 +1,73 @@
+{% load static %}
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="{% static 'style/main.css' %}">
+</head>
+
+<body style="background-color: salmon;">
+    <div class="hometop">
+        <div id="hometop">
+            <img src="{% static 'image/home.jpg' %}" alt="" width="60px" style="border-radius:50% ; height: 3rem;">
+            <p style="font-size: x-large;">Dev Search</p>
+        </div>
+        <button><a href="{% url 'users' %}" style="text-decoration: none;">Login / SignUp</a></button>
+    </div>
+
+    <div class="onetwo">
+        <div>
+            <p >CONNECT WITH <strong>DEVELOPERS</strong> </p>
+            <p>FROM AROUND THE WORLD</p>
+        </div>
+        <div class="homesecond">
+            <a href="{% url 'projects' %}" style="text-decoration: none;">
+                <button>Projects</button>
+            </a>
+            <a href="{% url 'allusers' %}" style="text-decoration: none;">
+                <button>Users</button>
+            </a>
+        </div>
+    </div>
+
+</body> -->
+
+<!-- </html> -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link rel="stylesheet" href="{% static 'style/main.css' %}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="homenavbar">
+        <div class="homelogo">
+            <span class="logo-box">DEV</span>
+            Search
+        </div>
+        <a href="#" class="signin">SIGN IN</a>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>CONNECT WITH DEVELOPERS</h1>
+        <p>FROM AROUND THE WORLD</p>
+        <button class="cta">CREATE YOUR PROFILE</button>
+        <div style="padding: 1rem;">
+            <button><a href="{% url 'projects' %}" class="pro">PROJECTS</a></button>
+        <button><a href="{% url 'allusers' %}" class="use">USERS</a></button>
+        </div>
+    
+    </section>
+
+</body>
+
+</html>

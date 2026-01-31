@@ -1,0 +1,19 @@
+{% load static %}
+<div class="navbar">
+    <div class="image">
+       <a href="{% url 'projects' %}"> <img src="{% static 'image/logo.jpg' %}" alt=""></a>
+    </div>
+    <div class="navmenu">
+        <div>
+            Developer
+        </div>
+        <div>
+            User
+        </div>
+        <div>
+            <button class="navbutton">
+                Login / SignUp
+            </button>
+        </div>
+    </div>
+</div>
